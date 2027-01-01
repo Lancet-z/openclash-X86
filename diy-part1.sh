@@ -17,6 +17,7 @@
 git clone https://github.com/eamonxg/luci-theme-aurora.git package/luci-theme-aurora
 git clone https://github.com/eamonxg/luci-app-aurora-config.git package/luci-app-aurora-config
 echo 'src-git argon https://github.com/jerrykuku/luci-theme-argon.git' >> "feeds.conf.default"
+echo "src-git vantage https://github.com/anothaDev/luci-theme-vantage.git" >> "feeds.conf.default"
 # 添加源
 echo "src-git nikki https://github.com/nikkinikki-org/OpenWrt-nikki.git;main" >> "feeds.conf.default"
 #echo 'src-git passwall https://github.com/xiaorouji/openwrt-passwall' >>feeds.conf.default
